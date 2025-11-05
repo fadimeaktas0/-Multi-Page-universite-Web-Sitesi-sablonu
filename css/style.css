@@ -1,0 +1,214 @@
+body {
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar-top {
+      background-color: #115298f0;
+      color: white;
+      padding: 5px 0;
+      font-size: 14px;
+    }
+
+    .navbar-middle {
+      background-color: #e0e0e0dc;
+      height: 80px;
+      color: #000;
+      font-weight: bold;
+      text-align: center; /* Bu yazıyı yatayda ortalar */
+      display: flex;
+      align-items: center; /* Bu dikeyde ortalamak içindir */
+      justify-content: center;
+    
+    }
+
+    .logo {
+      float: left;
+      height: 150px;
+      margin-left: 180px;
+      margin-top: 50px;
+      z-index: 1;
+    }
+
+    .quality-badge {
+      height: 130px;
+      float: right;
+      margin-right: 180px;
+      margin-top: 50px;
+      z-index: 1;
+    }
+
+    .navbar-main {
+      background-color: #3a3e42e8;
+      
+    }
+
+    .dropdown-menu {
+      background-color: #ffffff;
+      
+    }
+
+    .navbar-dark .navbar-nav .nav-link  {
+      color: white;
+    }
+
+    .footer {
+      background-color: #343a40;
+      color: white;
+      padding: 40px 0;
+    }
+
+    .dynamic-section {
+      background: linear-gradient(to right, #007bff, #ffffff);
+      color: #000;
+      padding: 60px 0;
+      animation: fadeSlide 15s infinite;
+    }
+
+    @keyframes fadeSlide {
+      0%, 100% { opacity: 1; transform: translateY(0); }
+      50% { opacity: 0.5; transform: translateY(-10px); }
+    }
+
+    .dynamic-item {
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.7);
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    .haber-kutu {
+      background-color: white;
+      border: 1px solid #ddd;
+      transition: background-color 0.3s ease;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      height: 100%;
+    }
+
+    .haber-kutu:hover {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .haber-kutu img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .haber-baslik {
+      font-weight: bold;
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    .haber-aciklama {
+      font-size: 0.9rem;
+      margin-top: 5px;
+    }
+
+    .row-gap {
+      row-gap: 20px;
+    }  
+    .bolum-baslik {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .duyuru-kutu,
+    .etkinlik-kutu {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 15px;
+      background-color: #f8f9fa;
+      padding: 10px 15px;
+      border-radius: 8px;
+      border-left: 4px solid #800000; /* bordo */
+    }
+
+    .tarih-kutu {
+      background-color: #800000;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+      width: 60px;
+      min-width: 60px;
+      border-radius: 6px;
+      margin-right: 15px;
+    }
+
+    .duyuru-icerik {
+      font-weight: 600;
+    }
+
+    .btn-tumu {
+      margin-top: 15px;
+    }
+
+    .hidden {
+      display: none;
+    }
+    .custom-link {
+      display: block;
+      color: black;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 8px 0;
+      transition: color 0.3s ease;
+    }
+  
+    .custom-link:hover {
+      color: #3b596d; /* koyu gri */
+      text-decoration: underline;
+    }  
+    .counter-box {
+      background-color: #ffffff; /* zeminle aynı renk */
+      padding: 20px;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+  
+    .counter-box:hover {
+      transform: translateY(-5px);
+    }
+
+  .label {
+    font-size: 1.1rem;
+    color: #230606;
+  }
+  .gallery-img {
+    width: 100%;
+    height: 500px;
+    object-fit: fill;
+  }
+  
+  /* İkinci seviye menüyü gizle, sadece hover'da göster */
+  .dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-submenu > .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-top: 0;
+  }
+
+  /* Hover rengi efekti */
+  .dropdown-submenu > .dropdown-item:hover {
+    background-color: #e9ecef; /* Açık gri arka plan */
+    color: #0d6efd; /* Bootstrap mavi tonu */
+  }
+
+  /* İkonu sağda tut */
+  .dropdown-submenu > .dropdown-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  

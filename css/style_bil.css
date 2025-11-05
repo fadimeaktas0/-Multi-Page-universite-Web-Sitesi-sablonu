@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+
+  .navbar-top {
+    background-color: #115298f0;
+    color: white;
+    padding: 5px 0;
+    font-size: 14px;
+  }
+
+  .navbar-middle {
+    background-color: #e0e0e0dc;
+    height: 80px;
+    color: #000;
+    font-weight: bold;
+    text-align: center; /* Bu yazıyı yatayda ortalar */
+    display: flex;
+    margin-bottom: 0px;
+    justify-content: center;
+  }
+  .logo {
+    height: 150px;
+    margin-left: 180px;
+    margin-top: 50px;
+    z-index: 1;
+  }
+
+
+  .navbar-main {
+    background-color: #3a3e42e8;
+    
+  }
+
+  .dropdown-menu {
+    background-color: #3a3e42e8;
+    color: white;
+  }
+
+  .navbar-dark .navbar-nav .nav-link  {
+    color: white;
+  }
+
+  .footer {
+    width: 100%;
+    background-color: #343a40; /* koyu gri */
+    color: white;
+    padding: 20px 0;
+    
+  }
+  footer.footer{
+    width: 100%;
+    position: relative;
+    left: 0;
+    right: 0;
+  }
+  .info-box {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+  
+  .info-img {
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  .info-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  
+  .shadow-box {
+    background-color: #800000; /* bordo */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+  }
+  
+  .shadow-box:hover {
+    transform: translateY(-5px);
+  }
+  
+  .white-icon {
+    filter: brightness(0) invert(1);
+  }
+  
+  
+  .gallery-img {
+    width: 100%;
+    height: 500px;
+    object-fit: fill;
+  }
+  .duyuru-kutu,
+  .etkinlik-kutu {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #800000; /* bordo */
+  }
+
+  .tarih-kutu {
+    background-color: #800000;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    border-radius: 6px;
+    margin-right: 15px;
+  }
+
+  .duyuru-icerik {
+    font-weight: 600;
+  }
+  @keyframes fadeSlide {
+    0%, 100% { opacity: 1; transform: translateY(0); }
+    50% { opacity: 0.5; transform: translateY(-10px); }
+  }
+  .hidden {
+    display: none;
+  }
+  .row-gap {
+    row-gap: 20px;
+  }  
